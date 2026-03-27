@@ -1,0 +1,6 @@
+<filter>
+    <filter-name>encodingFilter</filter-name>
+    <filter-class>org.springframework.web.filter.CharacterEncodingFilter</filter-class> 
+    <!-- 如果没有 Spring 包，可以使用原生的 Filter 实现，或者在 Servlet 中每页都写 request.setCharacterEncoding("UTF-8") -->
+    <!-- 这里为了简单，我们在 Servlet 中已经写了设置编码的代码，web.xml 可暂不配置过滤器 -->
+</filter>
